@@ -1,0 +1,175 @@
+/* ---------------------------------------------- */
+/* GLOBAL CONTAINER */
+/* ---------------------------------------------- */
+
+.home-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #e7eeff, #f9fbff);
+  padding: 60px 25px;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---------------------------------------------- */
+/* HERO SECTION */
+/* ---------------------------------------------- */
+
+.hero {
+  text-align: center;
+  margin-bottom: 10px;
+  animation: fadeIn 0.6s ease;
+}
+
+.hero-title {
+  font-size: 3.2rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #0f172a;
+}
+
+.hero-subtitle {
+  margin-top: 12px;
+  font-size: 1.15rem;
+  color: #475569;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* ---------------------------------------------- */
+/* SERVICES */
+/* ---------------------------------------------- */
+
+.services-section {
+  max-width: 600px;
+  width: 100%;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.services-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.services-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Lift Button (Sleek) */
+.lift-btn {
+  background: #2563eb;
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0px 3px 12px rgba(37, 99, 235, 0.35);
+}
+
+.lift-btn:hover {
+  background: #1e40af;
+  transform: translateY(-3px);
+}
+
+/* List */
+.services-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.services-list li {
+  font-size: 1.2rem;
+  padding: 12px 0;
+  color: #334155;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  animation: fadeInUp 0.5s ease;
+}
+
+.services-list li::before {
+  content: "▹";
+  color: #2563eb;
+  font-size: 1.4rem;
+}
+
+/* ---------------------------------------------- */
+/* CTA BUTTON */
+/* ---------------------------------------------- */
+
+.order-btn {
+  margin-top: 40px;
+  background: #10b981;
+  color: white;
+  padding: 18px 45px;
+  border: none;
+  border-radius: 40px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0px 5px 20px rgba(16, 185, 129, 0.3);
+  transition: 0.25s ease;
+}
+
+.order-btn:hover {
+  background: #059669;
+  transform: translateY(-4px);
+}
+
+/* ---------------------------------------------- */
+/* ANIMATIONS */
+/* ---------------------------------------------- */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------------------------------------- */
+/* RESPONSIVE DESIGN */
+/* ---------------------------------------------- */
+
+@media (max-width: 600px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  .services-title {
+    font-size: 1.5rem;
+  }
+  .order-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 1.6rem;
+  }
+  .services-title {
+    font-size: 1.2rem;
+  }
+  .lift-btn {
+    padding: 7px 14px;
+    font-size: 0.75rem;
+  }
+}
